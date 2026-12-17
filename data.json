@@ -106,6 +106,12 @@
           "title": "Reddit",
           "desc": "Posts and discussion.",
           "url": "https://www.reddit.com/u/tranquilizer014"
+        },
+        {
+          "tag": "COMM",
+          "title": "X/Twitter",
+          "desc": "Opinions.",
+          "url": "https://www.x.com/tranquilizer014"
         }
       ]
     }
